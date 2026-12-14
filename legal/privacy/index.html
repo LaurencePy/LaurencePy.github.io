@@ -14,9 +14,11 @@ permalink: /fourcutstudio/privacy/
   main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
   h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .5rem; }
   h2 { font-size: 1.15rem; margin: 2.2rem 0 .5rem; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
   p, li { margin: .5rem 0; }
   ul { padding-left: 1.25rem; }
   .muted { color: #5F5E5A; }
+  .table { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .95rem; }
   th, td { border: 1px solid #D6D4CE; padding: .5rem .6rem; text-align: left; vertical-align: top; }
   th { background: #ECEAE4; }
@@ -25,127 +27,208 @@ permalink: /fourcutstudio/privacy/
 </head>
 <body>
 <main>
+<p><a href="../ko/privacy/" lang="ko">한국어</a></p>
 <h1>FourCut Studio Privacy Policy</h1>
-<p class="muted">Effective 12 December 2026 · App version 1.5 and later</p>
+<p class="muted">Last updated 14 December 2026 · Android app, version 1.6 and later</p>
+<p class="muted">If the English and Korean versions differ, the English version applies, except where the law in Korea gives you a right that cannot be waived.</p>
 
-<p>FourCut Studio ("the app") lets you take or import photos and turn them into four-cut photo strips on your phone.
-This policy explains what information the app handles, when anything leaves your device, and the choices you have.
-The app is run by Laurence Eaton, an independent developer based in the United Kingdom ("we", "us"), who is the data controller for the information described here.
-You can reach us at <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a>.</p>
+<p>FourCut Studio ("the app") turns photos into four-cut photo strips on your phone. This policy says what information the app handles,
+when anything leaves your phone, how long it is kept and what you can do about it.</p>
+<p>The app is run by Laurence Eaton, an independent developer in the United Kingdom ("we", "us"), who is the controller of the information described here. Contact: <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a>.</p>
 
 <h2>In short</h2>
 <ul>
-<li>Your photos, strips and gallery stay <strong>on your device</strong>.</li>
-<li>Nothing is sent to us unless you choose <strong>Share Code</strong> (to send a strip) or <strong>Join</strong> (to open someone else's).</li>
-<li>The app has <strong>no accounts, no ads, no analytics, no crash-reporting service and no tracking</strong>.</li>
-<li>We do not sell your information or use it for advertising.</li>
+<li>Your photos, strips and gallery stay <strong>on your phone</strong>, unless you share a strip or send it to another app.</li>
+<li><strong>Share Code</strong> uploads a strip to our server. It can be opened for 24 hours. A strip that someone reports is kept longer, and we look at it.</li>
+<li><strong>Usage statistics and crash reports are off unless you switch them on.</strong> If you switch them on, what has been sent cannot later be picked out and deleted for one person.</li>
+<li>The <strong>QR code scanner is made by Google</strong> and sends Google some technical information about itself, whatever your switches say.</li>
+<li>There are no accounts and no ads. We do not sell your information.</li>
 </ul>
 
-<h2>What stays on your device</h2>
-<p>Photos you take, photos you import, the strips you make, strip notes, pose cards, your gallery and your settings are stored
-only on your device. We cannot see them. Removing the app removes this data. The app does not back it up to any cloud
-(Android backup is turned off).</p>
+<h2>What stays on your phone</h2>
+<p>Photos you take or import, your strips, strip notes, pose cards, your gallery, your settings, your answer about the terms, your answer to
+"Are you 16 or older?" and your two privacy switches are stored on your phone. We do not receive them (Share Code and the other cases below say what is sent).
+The app's secret keys for sharing are kept in your phone's secure storage. Android cloud backup is turned off for the app. Removing the app removes its data;
+copies you saved to your phone's photo library stay there.</p>
 
-<h2>Permissions the app asks for</h2>
-<table>
-<tr><th>Permission</th><th>Why</th></tr>
-<tr><td>Camera</td><td>To take photos for your strip and to scan share QR codes. Camera images are processed on your device.</td></tr>
-<tr><td>Photo library (add / save)</td><td>To save finished strips to your photo library. The app does not read your photo library.</td></tr>
-<tr><td>Photo picker</td><td>When you import photos, you choose them in the system photo picker. The app only receives the photos you pick.</td></tr>
-<tr><td>Internet</td><td>Only used by Share Code, Join and checking whether the share service is reachable.</td></tr>
+<h2>Permissions</h2>
+<div class="table"><table>
+<tr><th>Android permission</th><th>Why</th></tr>
+<tr><td>Camera</td><td>To take photos and to scan share QR codes. The pictures are processed on your phone.</td></tr>
+<tr><td>Storage (Android 12 and older only)</td><td>To save finished strips to your photo library. To import photos you use the system photo picker, and the app receives only what you pick.</td></tr>
+<tr><td>Internet, network and Wi-Fi state</td><td>Share Code, Join, the optional statistics and crash reports, the QR scanner's technical information, and knowing whether you are online.</td></tr>
 <tr><td>Vibration</td><td>Haptic feedback.</td></tr>
-</table>
-<p>The app does not use your location, contacts, microphone, calendar or advertising ID. You can withdraw any permission at any time in your device settings.</p>
+<tr><td>Biometrics, fingerprint, install referrer</td><td>Added automatically by software libraries the app is built with. The app does not ask for your fingerprint or face and does not read the install referrer.</td></tr>
+</table></div>
+<p>The app does not ask for your location, contacts, microphone, calendar or advertising ID.</p>
 
-<h2>What we receive when you share a strip</h2>
-<p>If you use <strong>Share Code</strong>, the app uploads to our share service:</p>
+<h2>Share Code and Join</h2>
+<p>You need to accept the <a href="../terms/">Terms of Use</a> to use these.</p>
+<h3>When you share a strip</h3>
+<p>The app uploads to our server:</p>
 <ul>
-<li><strong>Your photos:</strong> up to four photos of the strip and, if you used one, your custom frame image.</li>
-<li><strong>The strip design:</strong> layout, frame, filter, stickers, date-stamp text and how each photo is cropped.</li>
-<li><strong>File sizes</strong> and the times the share was created and ends.</li>
-<li><strong>Your agreement to the sharing notice:</strong> the app sends which notice version you agreed to and when. The service checks it and does not keep it.</li>
+<li><strong>Your photos:</strong> up to four photos of the strip. The app makes new copies of them first, which is designed to leave out location and camera details.</li>
+<li><strong>Your custom frame image,</strong> if you used one. It is uploaded <strong>exactly as the file you chose</strong>, including any information stored inside the file.</li>
+<li><strong>The strip design:</strong> layout, frame, filter, stickers (including any text you typed in them), date stamp text, how each photo is cropped,
+the app version, a random strip ID, image sizes and the times the strip was made and changed.</li>
+<li>File sizes, which version of the terms you accepted, and your device token (below).</li>
 </ul>
-<p>If you use <strong>Join</strong>, the app sends the code you typed or scanned, and downloads the strip.</p>
-<p>Photos of people are personal information. Share only photos you have the right to share, and only with the agreement of the people in them.</p>
+<p>Our server records the terms version and the time it received it.</p>
+<h3>When you join</h3>
+<p>The app sends the code you typed or scanned and your device token, and downloads the strip. We store codes only as one-way hashes. We do not tell the sender who opened their strip.</p>
+<h3>Who can see a shared strip</h3>
+<p><strong>Anyone who has the code or its QR code</strong> can open it while it lasts, and can keep a copy. It is not listed or searchable anywhere.
+We look at a shared strip's photos only when it has been reported to us. Photos of people are personal information: share only photos you have the right to share,
+with the agreement of the people in them.</p>
+<p>After you have used Share Code or Join, the app may also contact our server when you open Active Shares (to check your codes) or Settings (to count the senders you blocked).</p>
 
-<h2>Identifiers</h2>
+<h3>Device token, IP address and server logs</h3>
 <ul>
-<li><strong>Device token:</strong> the first time you share or join, the service gives your installation a random identifier. It is not linked to your name,
-email, phone number or advertising ID. The app keeps it in your device's secure storage; we store only a one-way hash of it.</li>
-<li><strong>Share code, internal share ID and stop-sharing key:</strong> random values, stored by the service only as one-way hashes.</li>
-<li><strong>IP address:</strong> used to limit how often requests can be made and to stop abuse. We store only a keyed hash of it
-(for IPv6, of its first half), for at most 24 hours. Our hosting provider also processes IP addresses to deliver the service.</li>
-</ul>
-
-<h2>Our lawful bases</h2>
-<p>Under UK data protection law (the UK GDPR and the Data Protection Act 2018), we rely on:</p>
-<ul>
-<li><strong>Contract:</strong> to provide the share or join you ask for.</li>
-<li><strong>Legitimate interests:</strong> to keep the service secure, limit request rates, prevent abuse, keep logs and deal with reports.</li>
-<li><strong>Legal obligation:</strong> where the law requires us to keep, remove or disclose information.</li>
-</ul>
-
-<h2>How long we keep shared strips</h2>
-<ul>
-<li>A shared strip can be opened for <strong>24 hours</strong>. Its photos and design are deleted within <strong>24 hours and 10 minutes</strong> of the share being created.</li>
-<li>When you choose <strong>Stop Sharing</strong> in the app, the photos and design are deleted immediately.</li>
-<li>An upload that is not finished is deleted within 40 minutes.</li>
-<li>For each share that is stopped or expires we keep a <strong>small record for 7 days</strong>: the hashed stop-sharing key, the share's internal ID,
-whether it was stopped or expired, and when. It contains <strong>no photos and no design</strong>. It lets the app show you that a share ended.</li>
-<li>People who opened your strip before it ended keep the copy they downloaded. We cannot delete copies on their devices.</li>
+<li><strong>Device token:</strong> the first time you share or join, our server gives your installation a random identifier. It is not your name, email, phone number or advertising ID.
+We store only a one-way hash of it, with the date it was made, the last day it was used and the latest terms version accepted. It is how we enforce limits, blocks and bans,
+and it links the strips you share and the reports you make to the same installation.</li>
+<li><strong>IP address:</strong> used to limit how often requests can be made and to stop abuse. We store only a keyed hash of it (for IPv6, of its first half), for about 24 hours at most.
+Our hosting provider also processes IP addresses to deliver the service.</li>
+<li><strong>Server logs:</strong> the kind of request, its result and how long it took, with a shortened hash of the device token. No photos, designs, codes or keys. Kept for up to 7 days.</li>
 </ul>
 
-<h2>Backups and logs</h2>
+<h2>Reporting, review and removal</h2>
+<p>A person who has opened a shared strip can report it from the download screen. The app sends the strip's ID, the code used to open it and one reason
+(illegal content, sexual content, bullying or harassment, "shows me without my agreement", or something else). No free text.</p>
 <ul>
-<li>Photos and designs are <strong>never backed up</strong>.</li>
-<li>Our database (which holds no photos and no designs) keeps point-in-time recovery for up to 7 days, so hashed identifiers, timestamps and file sizes may remain in recovery copies for up to 7 days after deletion.</li>
-<li>Service logs record the kind of request, its result and how long it took, with a shortened hash of the device token. They never contain photos, designs, share codes or keys. Logs are kept for up to 7 days.</li>
+<li>The strip is <strong>hidden at once</strong> and kept while we review it. One person, the operator, views its photos and sticker and date stamp text.</li>
+<li>It is held for <strong>up to 7 days</strong>. If we need advice we can extend this, to <strong>30 days at most</strong>. If nothing is decided in time it is deleted.</li>
+<li><strong>Stop Sharing does not delete a strip that has been reported.</strong> Nobody can open it any more, but its files are kept until the review is finished or the time runs out.</li>
+<li>After review it is restored (for the time it had left), removed, or removed with sharing turned off for that installation (a ban).</li>
+<li>Suspected child sexual exploitation or abuse content must be reported to the UK National Crime Agency. It is kept, hidden from everyone, for <strong>one year</strong>,
+and we keep what we sent for one year and the report's reference number for 5 years.</li>
+</ul>
+<p><strong>Report records</strong> hold the strip's ID, hashes of the reporter's and sender's device tokens, the reason, the times and the outcome. They hold no photos.
+Our server deletes them after 12 months (later if the strip is being kept for a year, as above). We may keep our own copy of these records, and a short note of each decision,
+for as long as we need them to show how reports were handled.</p>
+<p>You can also report by email with the share code, or about anything else in the app, and you do not have to be a user to do so. We may pass information to the police or other
+authorities where the law requires or allows it.</p>
+
+<h2>Blocking</h2>
+<p>If you block a sender, our server stores a pair of hashes (yours and theirs) and the date. You cannot then open strips they share. They are not told.
+<strong>Settings &gt; Privacy &gt; Unblock all</strong> removes your blocks. Reinstalling the app gives a new device token, so a block or ban can be got round that way.</p>
+
+<h2>Usage statistics and crash reports (optional)</h2>
+<p>There are two separate switches, both <strong>off</strong> until you turn them on, during setup or in <strong>Settings &gt; Privacy</strong>.
+They are only offered if you answer that you are 16 or older; your age answer is not sent anywhere. While both are off, the software for them is not started and nothing is sent for them.</p>
+<p>The data goes to <strong>PostHog</strong>, on its servers in the European Union (Frankfurt). PostHog receives your IP address when the app connects to it;
+the app tells PostHog not to work out your location from it.</p>
+<p>With either switch on, each item sent carries: a random ID made for this purpose (not your device token), a session ID, the time, your phone's maker and model,
+operating system name and version, app version and build, and the name and version of the PostHog software.</p>
+<h3>Usage statistics</h3>
+<p>Only these events: the app was opened; setup was finished; a strip was started (and from where); a layout was chosen; photos were added (camera or library, and how many);
+an editor tab was opened (frame, sticker or filter); a custom frame was added; a strip was saved (layout, whether it had a custom frame or text stickers) or saving failed (an error code);
+a "send to" button was used (which app); a share code was created or failed; a shared strip was joined or joining failed; a report was sent (which reason); a sender was blocked.
+Never photos, text you type, file names, codes or strip IDs.</p>
+<h3>Crash reports</h3>
+<p>When the app crashes or hits an error: the error type, its message and the list of code locations. Before sending, the app removes file addresses, phone storage paths and
+the query part of web addresses. We cannot promise that no other text ever appears in an error message.</p>
+<h3>Turning them off, and deletion</h3>
+<p>Turning both switches off stops sending, discards events not yet sent and deletes the random ID. A crash that was already waiting to be sent can still be sent,
+and if crash reports were ever on, some of PostHog's own files (including its random ID) stay on your phone until you clear the app's data or remove it.</p>
+<p><strong>We cannot delete statistics or crash reports for one person.</strong> They carry no name, account or device token, so we cannot tell which are yours.
+PostHog keeps them for up to 1 year.</p>
+
+<h2>The QR code scanner (Google ML Kit)</h2>
+<p>Scanning a QR code, with the camera or from a picture, uses Google's ML Kit, which is built into the app. The pictures are processed on your phone.
+Google says that ML Kit itself sends Google technical information for diagnostics and usage analytics: phone maker, model and operating system,
+the app's package name and version, an identifier for the installation (which Google says is not meant to identify you or your phone), performance figures,
+settings used, the size of the input and output, the kind of event and error codes, encrypted in transit.</p>
+<p>This is <strong>not controlled by the two switches above</strong>, and we cannot turn it off. It is part of the app, so it may happen around use of the scanner and possibly
+at other times. We do not receive this information and cannot delete it; Google's own privacy policy applies.
+See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>. If you do not want it, do not use the scanner
+(you can type the code instead); we have not checked that this stops all of it.</p>
+
+<h2>Other apps, email and this website</h2>
+<ul>
+<li><strong>"Send to" buttons and sharing a code:</strong> the app hands the finished strip image, or the code and its QR picture, to the app you choose (such as Instagram, WhatsApp or KakaoTalk).
+For an Instagram Story it also passes our app's Meta app ID. That app then handles it under its own policy. To show these buttons the app checks on your phone whether those apps are installed.</li>
+<li><strong>Email:</strong> if you write to us we receive your address and what you send, through Google's Gmail. We keep it as long as we need to deal with it and to keep a record of complaints.</li>
+<li><strong>This website:</strong> these pages are hosted by GitHub Pages. GitHub receives visitors' IP addresses and handles them under its own privacy statement. The pages set no cookies of ours.</li>
+<li><strong>Google Play</strong> distributes the app and handles information about your download under Google's own policy.</li>
 </ul>
 
-<h2>Who can see a shared strip</h2>
-<p>Anyone who has the share code or its QR code can open the strip until it ends. Shared strips are never listed, searchable or public in any other way.
-We do not look at your photos, except to act on a report of illegal content or a breach of our Terms.</p>
+<h2>How long we keep things</h2>
+<div class="table"><table>
+<tr><th>What</th><th>How long</th></tr>
+<tr><td>Shared photos, frame image and design</td><td>Openable for 24 hours. Normally deleted within about 10 minutes after that; a busy period or a fault can delay it. Stop Sharing deletes them at once (unless reported).</td></tr>
+<tr><td>An upload that was not finished</td><td>Normally deleted within about 40 minutes.</td></tr>
+<tr><td>A note that a share ended (hashed stop key, strip ID, how and when)</td><td>7 days.</td></tr>
+<tr><td>Reported strips</td><td>Until reviewed: up to 7 days, at most 30 if extended; 1 year if reported to the National Crime Agency.</td></tr>
+<tr><td>Report records</td><td>12 months on our server (see above for our own copy and the exception).</td></tr>
+<tr><td>Blocks</td><td>Until you unblock all, or either installation has not used the service for 12 months.</td></tr>
+<tr><td>Bans and device records (including terms acceptance)</td><td>Deleted after 12 months without using the service (sharing, joining, reporting or blocking). Later if a strip from that installation is being kept for a year.</td></tr>
+<tr><td>IP address hashes and request counters</td><td>About 24 hours at most.</td></tr>
+<tr><td>Server logs</td><td>Up to 7 days.</td></tr>
+<tr><td>Database recovery copies (no photos or designs)</td><td>Up to 7 days after deletion.</td></tr>
+<tr><td>Usage statistics and crash reports</td><td>Up to 1 year, at PostHog.</td></tr>
+</table></div>
+<p>Shared photos are not backed up.</p>
 
-<h2>Service providers and other apps</h2>
-<ul>
-<li><strong>Cloudflare, Inc.</strong> hosts the share service (Workers, R2 storage and D1 database) on our behalf. It processes the data described above only to run the service.
-Cloudflare chooses where data is stored, which may be outside the UK, and requests may be handled at locations worldwide. Transfers outside the UK are covered by the safeguards in Cloudflare's data processing terms.</li>
-<li><strong>Instagram, Facebook and other apps you choose:</strong> if you tap a "send to" button, the app hands the finished strip image to that app on your device through the Android share mechanism.
-The app does not send anything to those companies itself; what they do with the image is governed by their own policies.</li>
-</ul>
-<p>We do not sell personal information and do not share it with advertisers or data brokers.</p>
+<h2>Why we are allowed to use it</h2>
+<p>Under UK and EU data protection law we rely on the following:</p>
+<div class="table"><table>
+<tr><th>Purpose</th><th>Lawful basis</th></tr>
+<tr><td>Running Share Code and Join, including your device token</td><td>Contract with you. For other people shown in your photos: legitimate interests.</td></tr>
+<tr><td>Limits, security, logs, blocking</td><td>Legitimate interests in running a safe service.</td></tr>
+<tr><td>Recording terms acceptance</td><td>Contract, and legitimate interests in being able to show it.</td></tr>
+<tr><td>Reports, review, removal, bans, reporting to authorities</td><td>Legal obligations (including the Online Safety Act 2023) and legitimate interests.</td></tr>
+<tr><td>Usage statistics and crash reports</td><td>Your consent. You can withdraw it at any time in Settings.</td></tr>
+<tr><td>QR scanner technical information sent to Google</td><td>Legitimate interests in offering a QR scanner.</td></tr>
+<tr><td>Answering your emails and complaints</td><td>Legitimate interests and legal obligations.</td></tr>
+</table></div>
+
+<h2>Who receives information, and where</h2>
+<div class="table"><table>
+<tr><th>Who</th><th>What for and what</th><th>Where</th><th>How to avoid it</th></tr>
+<tr><td>Cloudflare, Inc. (our hosting provider)</td><td>Runs the share service: everything under Share Code, Join, reports and blocks.</td>
+<td>The released app's files and database are stored in the European Union. Requests can pass through Cloudflare locations worldwide. Test versions before release use a test server whose storage location Cloudflare chooses.</td><td>Do not use Share Code or Join.</td></tr>
+<tr><td>PostHog, Inc.</td><td>Holds usage statistics and crash reports for us.</td><td>Stored in Frankfurt, Germany. PostHog is a US company.</td><td>Leave both switches off.</td></tr>
+<tr><td>Google (ML Kit)</td><td>QR scanner technical information, for Google's diagnostics and analytics.</td><td>Google's servers, which may be anywhere.</td><td>Do not scan QR codes (see the note above).</td></tr>
+<tr><td>Google (Gmail)</td><td>Our email.</td><td>Google's servers.</td><td>Do not email us.</td></tr>
+<tr><td>GitHub, Inc.</td><td>Hosts these web pages.</td><td>United States and other places.</td><td>Do not visit the pages.</td></tr>
+<tr><td>Police, the National Crime Agency, courts, regulators</td><td>Only where the law requires or allows it.</td><td>United Kingdom, or as the law requires.</td><td>—</td></tr>
+</table></div>
+<p>Information can therefore be handled outside the United Kingdom and outside your country. We rely on the data protection terms of these providers and on the safeguards the law recognises for such transfers.</p>
+
+<h2>If you live in Korea</h2>
+<p>If you use Share Code or Join, your information is sent outside Korea as set out in the table above, over an encrypted connection, at the time you use the feature,
+and kept for the periods above. You can refuse by not using those features; the camera, editor and gallery still work.</p>
 
 <h2>Your choices and rights</h2>
 <ul>
-<li>Stop sharing a strip at any time from <strong>Active Shares</strong> in the app.</li>
-<li>Do not use Share Code or Join, and nothing is sent to us.</li>
-<li>Delete your local data by deleting strips in the app, or by removing the app.</li>
-<li>Because there are no accounts, shared strips can be linked to you only through the stop-sharing key held on your device. You have the right to ask for access to, correction or deletion of information we hold, to restrict or object to its use, and to receive a copy you can move elsewhere. Write to <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a> with the share code if you have one. We will answer within one month, unless the law allows longer.</li>
+<li>Stop sharing a strip from <strong>Active Shares</strong>. Unblock senders and change the privacy switches in <strong>Settings</strong>.</li>
+<li>Delete strips in the app, or remove the app, to delete what is on your phone.</li>
+<li>Depending on where you live, you can ask for access to or a copy of your information, ask us to correct or delete it, or object to or restrict how we use it.
+Write to <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a>. We will reply within one month unless the law allows longer.</li>
+<li>Because there are no accounts, we can usually find your information only from a share code you give us. We may not be able to find it, and there is no button that deletes your device record early.
+We may have to keep reported content and report records even if you ask us to delete them.</li>
 </ul>
 
-<h2>Complaints</h2>
-<p>If you are unhappy with how we have handled your information, write to <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a>. We will acknowledge your complaint within 30 days, look into it and tell you the outcome without undue delay.
-You can also complain to the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a>.
-If you live outside the UK, you may also be able to complain to your local data protection authority.</p>
-
-<h2>Reporting a shared strip</h2>
-<p>If a shared strip contains illegal content or shows you without your agreement, write to <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a> with the share code.
-We remove shares that break the law or our <a href="../terms/">Terms of Use</a>.</p>
-
 <h2>Children</h2>
-<p>The app is not directed at children under 14. You must be 14 or older to use Share Code or Join. If you are younger, do not use them without a parent or guardian's
-agreement and supervision. We do not knowingly collect information from children under 14; if you believe a child has shared a strip, contact us and we will delete it.
-The camera, editor and gallery work entirely on the device and send nothing to us.</p>
+<p>The app is meant for people aged 13 and over and is not directed at children. You must be <strong>14 or older</strong> to use Share Code or Join.
+The app does not check your age before sharing. Usage statistics and crash reports are only offered to people who say they are 16 or older.
+If you believe a child under 14 has shared a strip, email us with the code and we will delete it.</p>
 
 <h2>Security</h2>
-<p>All network traffic is encrypted in transit (HTTPS). Codes, identifiers and keys are random and stored only as hashes. The app keeps its device token in your device's secure storage.
-No system is perfectly secure. If a breach affects your information, we will notify you and the authorities as the law requires.</p>
+<p>Connections are encrypted (HTTPS). Codes, tokens and keys are random, and our server stores them only as hashes. No system is perfectly secure.
+If a breach affects your information, we will tell you and the authorities as the law requires.</p>
+
+<h2>Complaints</h2>
+<p>If you are unhappy with how we have handled your information, email <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a>. We will acknowledge your complaint within 30 days,
+look into it and tell you the outcome without undue delay. You can also complain to the Information Commissioner's Office at
+<a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a>, or to the data protection authority where you live.</p>
 
 <h2>Changes</h2>
-<p>We will post any change to this policy on this page and update the date at the top. If a change is significant, we will also tell you in the app.</p>
+<p>We will post changes on this page and update the date at the top. If a change is significant, we will also tell you in the app.</p>
 
 <h2>Contact</h2>
-<p>Laurence Eaton · <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a></p>
+<p>Laurence Eaton, United Kingdom · <a href="mailto:la.blueyy@gmail.com">la.blueyy@gmail.com</a></p>
 </main>
 </body>
 </html>
